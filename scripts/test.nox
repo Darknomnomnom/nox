@@ -1,0 +1,6 @@
+/* This comment has a * in the middle */
+print "Success!";
+
+/* This one spans
+   multiple lines */
+var x = 10;

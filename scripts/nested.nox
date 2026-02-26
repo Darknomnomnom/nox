@@ -1,0 +1,10 @@
+/* Level 1: This is the main comment.
+
+   /* Level 2: I am a nested comment.
+      var ignoreMe = true;
+   */
+
+   Level 1: Still inside the main comment.
+*/
+
+print "Nesting works!";
